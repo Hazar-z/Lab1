@@ -1,3 +1,5 @@
+package org.example;
+
 public class User implements Comparable<User> {
     private String username;
     private String password;
@@ -11,11 +13,11 @@ public class User implements Comparable<User> {
 
     public String getUsername() {
         return username;
-    }
+    } //a getter method of username
 
     public String getPassword() {
         return password;
-    }
+    }  // a getter method of password
 
     private void validateUsername(String username) {
         if (username == null || username.isEmpty()) {//בדיקת אם השם NULL או ריק

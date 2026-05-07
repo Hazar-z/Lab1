@@ -1,3 +1,5 @@
+package org.example;
+
 import java.io.File; // Tool for finding files from our own disk
 import java.io.FileNotFoundException;   //exceptions
 import java.util.ArrayList;  // a 'dynamic' array that can grow or shrink in size
